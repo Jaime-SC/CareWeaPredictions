@@ -1,3 +1,7 @@
+> ⚠️ **Proyecto reemplazado (legacy).** Este es el v1 y ya no se usa. La versión actual es
+> [CareWeaPredictions-v2](https://github.com/Jaime-SC/CareWeaPredictions-v2), en producción en
+> https://careweapredictions-v2.vercel.app. Este repo queda archivado como referencia.
+
 # CareWeaPredictions — Motor de Predicción Deportiva & Análisis Estadístico
 
 ![Next.js](https://img.shields.io/badge/Next.js-16-App%20Router-black?style=flat-square&logo=next.js)
